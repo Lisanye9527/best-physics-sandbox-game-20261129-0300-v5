@@ -1,4 +1,6 @@
-[![make.fun entry](https://make.fun/api/badges/entry/Lisanye9527/best-physics-sandbox-game-20261129-0300-v5/image.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300) [![round](https://make.fun/api/badges/round/Lisanye9527/best-physics-sandbox-game-20261129-0300-v5/image.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300) [![reward](https://make.fun/api/badges/reward/Lisanye9527/best-physics-sandbox-game-20261129-0300-v5/image.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300)
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Lisanye9527/best-physics-sandbox-game-20261129-0300-v5/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Lisanye9527/best-physics-sandbox-game-20261129-0300-v5/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
 # Tumbleyard — a physics sandbox game
 
